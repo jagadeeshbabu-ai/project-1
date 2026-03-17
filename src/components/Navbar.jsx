@@ -17,7 +17,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-40 border-b border-slate-800/50 bg-slate-950/70 backdrop-blur">
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
         <a href="#home" className="text-lg font-semibold tracking-wide text-white">
-          [Your Name]
+          [B.Jagadeesh babu]
         </a>
 
         <nav className="hidden items-center gap-3 md:flex">
